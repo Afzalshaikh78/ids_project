@@ -1,0 +1,286 @@
+{
+  "zero_day_caught_by_anomaly_detector": {
+    "test_index": 4,
+    "true_label": "mscan",
+    "true_category": "probe",
+    "supervised_prob_malicious": 0.0584,
+    "anomaly_score_0to1": 0.6884,
+    "supervised_top_reasons": [
+      {
+        "feature": "src_bytes",
+        "value": -0.008,
+        "shap_contribution": 3.1219,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.32,
+        "shap_contribution": 1.8439,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "count",
+        "value": -0.726,
+        "shap_contribution": -1.6747,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_host_same_src_port_rate",
+        "value": -0.383,
+        "shap_contribution": -1.483,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_bytes",
+        "value": -0.005,
+        "shap_contribution": -0.961,
+        "direction": "pushes toward NORMAL"
+      }
+    ],
+    "anomaly_top_reasons": [
+      {
+        "feature": "flag_RSTO",
+        "value": 8.925,
+        "shap_contribution": 2.748,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "service_telnet",
+        "value": 7.248,
+        "shap_contribution": 1.8152,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.32,
+        "shap_contribution": 1.7577,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_srv_rerror_rate",
+        "value": 1.846,
+        "shap_contribution": 1.7504,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "srv_rerror_rate",
+        "value": 1.17,
+        "shap_contribution": 1.2683,
+        "direction": "pushes toward MALICIOUS"
+      }
+    ]
+  },
+  "zero_day_missed_by_supervised_but_caught_by_anomaly": {
+    "test_index": 4,
+    "true_label": "mscan",
+    "true_category": "probe",
+    "supervised_prob_malicious": 0.0584,
+    "anomaly_score_0to1": 0.6884,
+    "supervised_top_reasons": [
+      {
+        "feature": "src_bytes",
+        "value": -0.008,
+        "shap_contribution": 3.1219,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.32,
+        "shap_contribution": 1.8439,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "count",
+        "value": -0.726,
+        "shap_contribution": -1.6747,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_host_same_src_port_rate",
+        "value": -0.383,
+        "shap_contribution": -1.483,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_bytes",
+        "value": -0.005,
+        "shap_contribution": -0.961,
+        "direction": "pushes toward NORMAL"
+      }
+    ],
+    "anomaly_top_reasons": [
+      {
+        "feature": "flag_RSTO",
+        "value": 8.925,
+        "shap_contribution": 2.748,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "service_telnet",
+        "value": 7.248,
+        "shap_contribution": 1.8152,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.32,
+        "shap_contribution": 1.7577,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_srv_rerror_rate",
+        "value": 1.846,
+        "shap_contribution": 1.7504,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "srv_rerror_rate",
+        "value": 1.17,
+        "shap_contribution": 1.2683,
+        "direction": "pushes toward MALICIOUS"
+      }
+    ]
+  },
+  "known_attack_example": {
+    "test_index": 0,
+    "true_label": "neptune",
+    "true_category": "dos",
+    "supervised_prob_malicious": 1.0,
+    "anomaly_score_0to1": 0.7644,
+    "supervised_top_reasons": [
+      {
+        "feature": "src_bytes",
+        "value": -0.008,
+        "shap_contribution": 4.3921,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "count",
+        "value": 1.265,
+        "shap_contribution": 1.9301,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "service_private",
+        "value": 2.183,
+        "shap_contribution": 1.9034,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.874,
+        "shap_contribution": 1.4966,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_same_srv_rate",
+        "value": -1.072,
+        "shap_contribution": 1.0103,
+        "direction": "pushes toward MALICIOUS"
+      }
+    ],
+    "anomaly_top_reasons": [
+      {
+        "feature": "service_private",
+        "value": 2.183,
+        "shap_contribution": 2.1781,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "same_srv_rate",
+        "value": -1.412,
+        "shap_contribution": 2.0734,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_srv_rerror_rate",
+        "value": 2.754,
+        "shap_contribution": 1.7525,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "count",
+        "value": 1.265,
+        "shap_contribution": 1.5429,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_rerror_rate",
+        "value": 2.874,
+        "shap_contribution": 1.4707,
+        "direction": "pushes toward MALICIOUS"
+      }
+    ]
+  },
+  "normal_traffic_example": {
+    "test_index": 2,
+    "true_label": "normal",
+    "true_category": "normal",
+    "supervised_prob_malicious": 0.0003,
+    "anomaly_score_0to1": 0.1266,
+    "supervised_top_reasons": [
+      {
+        "feature": "src_bytes",
+        "value": -0.006,
+        "shap_contribution": -3.8612,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "count",
+        "value": -0.726,
+        "shap_contribution": -0.7254,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_host_count",
+        "value": -0.485,
+        "shap_contribution": -0.6555,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_host_diff_srv_rate",
+        "value": -0.227,
+        "shap_contribution": -0.6352,
+        "direction": "pushes toward NORMAL"
+      },
+      {
+        "feature": "dst_host_same_srv_rate",
+        "value": 0.198,
+        "shap_contribution": -0.5923,
+        "direction": "pushes toward NORMAL"
+      }
+    ],
+    "anomaly_top_reasons": [
+      {
+        "feature": "service_ftp_data",
+        "value": 4.167,
+        "shap_contribution": 1.1434,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "logged_in",
+        "value": -0.809,
+        "shap_contribution": 0.8834,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "dst_host_same_src_port_rate",
+        "value": 1.494,
+        "shap_contribution": 0.6828,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "src_bytes",
+        "value": -0.006,
+        "shap_contribution": 0.4147,
+        "direction": "pushes toward MALICIOUS"
+      },
+      {
+        "feature": "service_http",
+        "value": -0.686,
+        "shap_contribution": -0.2137,
+        "direction": "pushes toward NORMAL"
+      }
+    ]
+  }
+}
